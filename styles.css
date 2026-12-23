@@ -281,12 +281,31 @@ body.modal-open { overflow: hidden; }
   .hero-actions .button { width: 100%; }
   .feature-row { grid-template-columns: 1fr; }
   .service-row {
-    grid-template-columns: 32px 46px 1fr 38px;
-    padding: 12px 0;
+    grid-template-columns: 28px 44px minmax(0, 1fr) 38px;
+    column-gap: 10px;
+    min-height: 112px;
+    padding: 10px 0;
   }
-  .service-row strong { grid-column: 3; grid-row: 2; margin: 0; text-align: left; font-size: 13px; }
+  .service-row h3 {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+    margin: 0 0 18px;
+    font-size: 18px;
+    line-height: 1.15;
+  }
+  .service-row strong {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+    margin: 0 0 0;
+    text-align: left;
+    font-size: 13px;
+  }
   .service-row p { display: none; }
-  .service-row > a { grid-column: 4; grid-row: 1 / span 2; }
+  .service-icon { width: 40px; height: 40px; }
+  .service-number { font-size: 10px; }
+  .service-row > a { grid-column: 4; grid-row: 1 / span 2; width: 36px; height: 36px; }
   .gallery-grid { grid-template-columns: 1fr; height: auto; }
   .gallery-tall { grid-row: auto; height: 360px; }
   .gallery-item:not(.gallery-tall) { height: 260px; }
